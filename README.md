@@ -1,5 +1,14 @@
 # PGA2D.jl
 
+> [!NOTE]
+> PGA2D.jl is superseded by `CliffordGeometry.PGA2D` in
+> [CliffordGeometry.jl](https://github.com/ATell-SoundTheory/CliffordGeometry.jl), which adds
+> typed points, lines and motors, as well as frontends for 3D projective geometry, conformal
+> geometry (circles and spheres), 3D vectors and rotors, and spacetime. The functions of
+> this package remain available there as deprecated aliases; replace `using PGA2D` with
+> `using CliffordGeometry.PGA2D` and see the
+> [migration guide](https://ATell-SoundTheory.github.io/CliffordGeometry.jl/dev/migration/).
+
 [![Dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://ATell-SoundTheory.github.io/PGA2D.jl/dev)
 [![Build Status](https://github.com/ATell-SoundTheory/PGA2D.jl/workflows/CI/badge.svg)](https://github.com/ATell-SoundTheory/PGA2D.jl/actions)
 
